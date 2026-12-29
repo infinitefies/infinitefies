@@ -8,7 +8,11 @@
 
 &nbsp;
 
-<img src="https://pbs.twimg.com/media/HURaxb7bAAAtXG6?format=jpg&name=large" width="500" align="left">
+<div align="left">
+
+<img src="https://pbs.twimg.com/media/HURaxb7bAAAtXG6?format=jpg&name=large" width="500">
+
+</div>
 
 <div align="center">
 
