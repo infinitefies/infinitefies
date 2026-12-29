@@ -8,7 +8,7 @@
 
 &nbsp;
 
-<img src="https://github.com/infinitefies/infinitefies/blob/ce1d3bf04d062f7b56f557fb479c7a9c13081820/HURaxb7bAAAtXG6.webp" width="500px" align="left">
+<img src="https://pbs.twimg.com/media/HURaxb7bAAAtXG6?format=jpg&name=large" width="500px" align="left">
 
 <div align="center">
 
